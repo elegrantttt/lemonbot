@@ -19,7 +19,7 @@ Resets the swear jar database for the entire server. See [Swear Jar](#swear-jar)
 Resets swears for one user. See [Swear Jar](#swear-jar).\
 `user`: The user to clear.
 ### `/embed <file> [message]`
-Send embeds from a JSON file. See [JSON Embed Syntax](./embed_to_json.md).\
+Send embeds from a JSON file. See [JSON Embed Syntax](./json_to_embed.md).\
 `file`: The JSON file with the embeds.\
 `message`: The message to attach the embeds to.
 ## Lemons
